@@ -1,0 +1,36 @@
+public class Singleton{
+	private Singleton(){}
+	public void Singleton instance = null;
+	
+	public Singleton callSingleton(){
+		if(instance ==null){
+		instance = new Singleton();
+}		else return instance;
+	}
+}
+
+
+
+
+DDl 
+CRUD - Create, read, update and delete.
+
+insert into table ( id , name) values (1,'satyam');
+
+select * from table;
+
+update table set name = 'satyam2' where name = 'satyam';
+
+delete from table where id = 1;
+
+
+how is oops useed in automation,
+
+verification and validation.
+Union ans union all 
+
+xpath?
+
+version control?
+
+DML,DDl
